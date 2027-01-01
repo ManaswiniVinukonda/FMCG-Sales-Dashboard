@@ -16,6 +16,10 @@ Units Sold, OOS Rate, OTIF %, Inventory Turnover
 - West is the top region
 - Dairy is the top category by revenue
 - OTIF is about 85.6%
+## Files
+- `FMCG_Raw_Data.xlsx`: original data before cleaning
+- `FMCG sales Dashboard.xlsx`: cleaned data, model and dashboard
+- `Dashboard.png`: dashboard preview
 
 ## How to use
 Download the .xlsx file, open it in Excel for Windows and use the slicers.
