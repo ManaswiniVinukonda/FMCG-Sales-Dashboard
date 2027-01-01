@@ -2,7 +2,7 @@
 
 Excel dashboard analysing FMCG sales, inventory and delivery performance.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Tools
 Excel, Power Pivot, DAX, PivotCharts, Slicers
